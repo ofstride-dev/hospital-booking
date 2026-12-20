@@ -11,11 +11,11 @@ export type Doctor = {
 export const doctors: Doctor[] = [
   {
     id: "dr-abhhimanyu-singh",
-    name: "Dr. Abhhimanyu Singh",
-    firstName: "Abhhimanyu",
+    name: "Dr. Abhimanyu Singh",
+    firstName: "Abhimanyu",
     specialty: "General Physician",
     initials: "AS",
-    bio: "General physician consultations at Dr. Abhhimanyu's Family Care Clinic, JP Nagar 9th Phase, Bangalore.",
+    bio: "General physician consultations at Dr. Abhimanyu's Family Care Clinic, JP Nagar 9th Phase, Bangalore.",
     // Add a photo here once you place one in public/photos/, e.g. "/photos/doctor-abhhimanyu-singh.jpg".
   },
 ];

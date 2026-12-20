@@ -41,7 +41,7 @@ export type EmailResult = {
 };
 
 const DOCTORS: Record<string, string> = {
-  "dr-abhhimanyu-singh": "Dr. Abhhimanyu Singh",
+  "dr-abhhimanyu-singh": "Dr. Abhimanyu Singh",
 };
 
 function isRecord(value: unknown): value is Record<string, unknown> {

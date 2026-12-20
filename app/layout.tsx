@@ -7,7 +7,7 @@ import { clinic } from "@/lib/clinic";
 export const metadata: Metadata = {
   title: `${clinic.name} | General Physician, Bangalore`,
   description:
-    "Book appointments with Dr. Abhhimanyu Singh for general physician care at our clinic in JP Nagar 9th Phase, Bangalore.",
+    "Book appointments with Dr. Abhimanyu Singh for general physician care at our clinic in JP Nagar 9th Phase, Bangalore.",
   applicationName: clinic.name,
   keywords: [
     "general physician",

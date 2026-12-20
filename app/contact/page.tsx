@@ -11,7 +11,7 @@ import { clinic } from "@/lib/clinic";
 export const metadata: Metadata = {
   title: `Contact | ${clinic.name}`,
   description:
-    "Contact Dr. Abhhimanyu's Family Care Clinic in JP Nagar 9th Phase, Bangalore, with questions about appointments, billing, or visiting us.",
+    "Contact Dr. Abhimanyu's Family Care Clinic in JP Nagar 9th Phase, Bangalore, with questions about appointments, billing, or visiting us.",
 };
 
 export default function ContactPage() {

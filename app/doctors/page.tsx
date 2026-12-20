@@ -14,7 +14,7 @@ import { clinic } from "@/lib/clinic";
 export const metadata: Metadata = {
   title: `Doctors | ${clinic.name}`,
   description:
-    "Dr. Abhhimanyu Singh, General Physician at Dr. Abhhimanyu's Family Care Clinic, JP Nagar 9th Phase, Bangalore.",
+    "Dr. Abhimanyu Singh, General Physician at Dr. Abhimanyu's Family Care Clinic, JP Nagar 9th Phase, Bangalore.",
 };
 
 export default function DoctorsPage() {

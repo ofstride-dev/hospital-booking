@@ -4,7 +4,7 @@ import AdminLogin from "@/components/AdminLogin";
 import { LockIcon } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: "Admin sign in | Dr. Abhhimanyu's Family Care Clinic",
+  title: "Admin sign in | Dr. Abhimanyu's Family Care Clinic",
 };
 
 export default function AdminLoginPage() {

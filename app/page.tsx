@@ -15,7 +15,7 @@ import {
 export const metadata: Metadata = {
   title: `Home | ${clinic.name}`,
   description:
-    "Book a general physician consultation with Dr. Abhhimanyu Singh at our clinic in JP Nagar 9th Phase, Bangalore.",
+    "Book a general physician consultation with Dr. Abhimanyu Singh at our clinic in JP Nagar 9th Phase, Bangalore.",
 };
 
 const steps = [
@@ -58,7 +58,7 @@ export default function HomePage() {
             </h1>
 
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
-              Visit Dr. Abhhimanyu Singh for general physician consultations at our
+              Visit Dr. Abhimanyu Singh for general physician consultations at our
               clinic in JP Nagar 9th Phase, Bangalore.
             </p>
           </div>
@@ -80,7 +80,7 @@ export default function HomePage() {
               Care for everyday health concerns.
             </h2>
             <p className="mt-4 max-w-xl text-slate-600">
-              Dr. Abhhimanyu Singh provides general physician consultations at our
+              Dr. Abhimanyu Singh provides general physician consultations at our
               clinic in JP Nagar 9th Phase, Bangalore. Book for an illness, a
               check-up, or a follow-up.
             </p>
