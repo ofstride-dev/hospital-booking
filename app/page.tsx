@@ -15,14 +15,14 @@ import {
 export const metadata: Metadata = {
   title: `Home | ${clinic.name}`,
   description:
-    "Book a general medicine consultation with Dr. Abhhimanyu Singh at our clinic in JP Nagar 9th Phase, Bangalore.",
+    "Book a general physician consultation with Dr. Abhhimanyu Singh at our clinic in JP Nagar 9th Phase, Bangalore.",
 };
 
 const steps = [
   {
     number: "01",
     title: "Choose a time",
-    text: "Select General Medicine and a date and time that work for you.",
+    text: "Select General Physician and a date and time that work for you.",
   },
   {
     number: "02",
@@ -58,21 +58,21 @@ export default function HomePage() {
             </h1>
 
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
-              Visit Dr. Abhhimanyu Singh for general medicine consultations at our
+              Visit Dr. Abhhimanyu Singh for general physician consultations at our
               clinic in JP Nagar 9th Phase, Bangalore.
             </p>
           </div>
         </div>
       </section>
 
-      {/* General medicine + clinic details */}
+      {/* General physician + clinic details */}
       <section
         className="border-t border-brand-100/70 bg-brand-50/40 py-16 sm:py-20"
         aria-labelledby="services-heading"
       >
         <div className="shell grid gap-8 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-center">
           <div>
-            <p className="text-sm font-semibold text-brand-700">General Medicine</p>
+            <p className="text-sm font-semibold text-brand-700">General Physician</p>
             <h2
               id="services-heading"
               className="mt-2 text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl"
@@ -80,7 +80,7 @@ export default function HomePage() {
               Care for everyday health concerns.
             </h2>
             <p className="mt-4 max-w-xl text-slate-600">
-              Dr. Abhhimanyu Singh provides general medicine consultations at our
+              Dr. Abhhimanyu Singh provides general physician consultations at our
               clinic in JP Nagar 9th Phase, Bangalore. Book for an illness, a
               check-up, or a follow-up.
             </p>
@@ -231,7 +231,7 @@ export default function HomePage() {
                 Ready when you are.
               </h2>
               <p className="mx-auto mt-3 max-w-xl text-base text-brand-100">
-                Book a general medicine consultation or call the clinic at{" "}
+                Book a general physician consultation or call the clinic at{" "}
                 {clinic.phone}.
               </p>
               <div className="mt-7 flex flex-col items-center justify-center gap-3 sm:flex-row">

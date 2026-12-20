@@ -5,12 +5,12 @@ import SiteFooter from "@/components/SiteFooter";
 import { clinic } from "@/lib/clinic";
 
 export const metadata: Metadata = {
-  title: `${clinic.name} | General Medicine, Bangalore`,
+  title: `${clinic.name} | General Physician, Bangalore`,
   description:
-    "Book appointments with Dr. Abhhimanyu Singh for general medicine care at our clinic in JP Nagar 9th Phase, Bangalore.",
+    "Book appointments with Dr. Abhhimanyu Singh for general physician care at our clinic in JP Nagar 9th Phase, Bangalore.",
   applicationName: clinic.name,
   keywords: [
-    "general medicine",
+    "general physician",
     "JP Nagar Bangalore",
     "family care clinic",
     "doctor appointment",

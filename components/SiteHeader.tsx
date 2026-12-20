@@ -34,9 +34,9 @@ export default function SiteHeader() {
           <img
             src="/logo.jpg"
             alt=""
-            width={44}
-            height={44}
-            className="h-11 w-11 shrink-0 rounded-xl ring-1 ring-brand-100"
+            width={52}
+            height={52}
+            className="h-[52px] w-[52px] shrink-0 rounded-xl ring-1 ring-brand-100"
           />
           <span className="min-w-0 leading-tight">
             <span className="block truncate text-sm font-semibold text-slate-900">

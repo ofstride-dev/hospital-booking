@@ -13,14 +13,14 @@ export const doctors: Doctor[] = [
     id: "dr-abhhimanyu-singh",
     name: "Dr. Abhhimanyu Singh",
     firstName: "Abhhimanyu",
-    specialty: "General Medicine",
+    specialty: "General Physician",
     initials: "AS",
-    bio: "General medicine consultations at Dr. Abhhimanyu's Family Care Clinic, JP Nagar 9th Phase, Bangalore.",
+    bio: "General physician consultations at Dr. Abhhimanyu's Family Care Clinic, JP Nagar 9th Phase, Bangalore.",
     // Add a photo here once you place one in public/photos/, e.g. "/photos/doctor-abhhimanyu-singh.jpg".
   },
 ];
 
-export const specialties = ["All", "General Medicine"] as const;
+export const specialties = ["All", "General Physician"] as const;
 
 export const reasonsForVisit = [
   "General check-up",

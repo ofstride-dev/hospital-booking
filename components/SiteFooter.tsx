@@ -19,21 +19,21 @@ export default function SiteFooter() {
               <img
                 src="/logo.jpg"
                 alt=""
-                width={44}
-                height={44}
-                className="h-11 w-11 rounded-xl ring-1 ring-brand-100"
+                width={52}
+                height={52}
+                className="h-[52px] w-[52px] rounded-xl ring-1 ring-brand-100"
               />
               <span className="leading-tight">
                 <span className="block text-sm font-semibold text-slate-900">
                   {clinic.name}
                 </span>
                 <span className="block text-[11px] text-slate-500">
-                  General Medicine
+                  General Physician
                 </span>
               </span>
             </div>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-slate-600">
-              General medicine consultations in JP Nagar 9th Phase, Bangalore.
+              General physician consultations in JP Nagar 9th Phase, Bangalore.
             </p>
           </div>
 

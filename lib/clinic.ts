@@ -2,7 +2,7 @@ export const clinic = {
   name: "Dr. Abhhimanyu's Family Care Clinic",
   shortName: "Family Care Clinic",
   doctorName: "Dr. Abhhimanyu Singh",
-  specialty: "General Medicine",
+  specialty: "General Physician",
   phone: "+91 81972 77466",
   phoneHref: "+918197277466",
   phoneDisplay: "81972 77466",

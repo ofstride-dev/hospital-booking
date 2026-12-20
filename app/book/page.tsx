@@ -5,7 +5,7 @@ import { clinic } from "@/lib/clinic";
 export const metadata: Metadata = {
   title: `Book Appointment | ${clinic.name}`,
   description:
-    "Book a general medicine consultation with Dr. Abhhimanyu Singh at our JP Nagar, Bangalore clinic.",
+    "Book a general physician consultation with Dr. Abhhimanyu Singh at our JP Nagar, Bangalore clinic.",
 };
 
 export default function BookingPage() {
@@ -17,7 +17,7 @@ export default function BookingPage() {
             Book an appointment
           </h1>
           <p className="mt-3 max-w-2xl text-slate-600">
-            Choose a time that works for a general medicine consultation with Dr. Abhhimanyu Singh. We&apos;ll confirm your appointment as soon as we can.
+            Choose a time that works for a general physician consultation with Dr. Abhhimanyu Singh. We&apos;ll confirm your appointment as soon as we can.
           </p>
         </div>
       </section>

@@ -6,8 +6,8 @@ The UI is Next.js on Vercel. Booking submissions go through server API routes (`
 
 ## Pages
 
-- **Home** — hero with a prominent booking button and large headline, plus general medicine details, clinic details, a doctor preview, how booking works, and a call-to-action band.
-- **Doctors** — Dr. Abhhimanyu Singh, General Medicine, with a booking link that preselects him (`/book?doctor=dr-abhhimanyu-singh`).
+- **Home** — hero with a prominent booking button and large headline, plus general physician details, clinic details, a doctor preview, how booking works, and a call-to-action band.
+- **Doctors** — Dr. Abhhimanyu Singh, General Physician, with a booking link that preselects him (`/book?doctor=dr-abhhimanyu-singh`).
 - **Book Appointment** — collects patient name, phone, doctor, date, time, and reason for visit (plus optional notes). Includes client-side validation, a live summary sidebar, before-you-visit guidance, and a confirmation screen with a reference number.
 - **Contact** — emergency guidance, phone/email/address/hours, what to expect, and a validated contact form.
 - **Dashboard** — `/dashboard`, Basic Auth, recent bookings with call outcomes, recordings, transcripts, and database counts.
